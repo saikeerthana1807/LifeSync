@@ -2,14 +2,14 @@
 Organize your life. Simplify your day.
 
 ## Try it
-[Open the live demo](https://saikeerthana1807.github.io/LifeSync/). GitHub Pages runs the browser version only. For an offline sample dashboard, open src/main/resources/static/index.html in your browser. This mode keeps changes in local browser storage.
+[Open the live demo](https://saikeerthana1807.github.io/LifeSync/). Sign up with a name, email and password or log in to an existing planner. GitHub Pages stores each planner encrypted in the current browser profile. Use a unique password. There is no email verification, password recovery or cross-device sync on Pages. Clearing site data removes local accounts. Log out before leaving a shared device. Old demo data is never assigned to a new account.
 
 For accounts and household sharing, use Java 21 or later. Install Maven 3.9 or later. Run the following from the project directory and open http://127.0.0.1:8787 in a browser.
 
     mvn package
     java -jar target/lifesync-1.jar
 
-Use Create account to start with a blank planner. Closing the sign-in window shows the local demo. To sign in again use Settings. Keep the terminal open while using the app. Stop it with Control-C. The embedded H2 database lives in ./data. Keep that directory private and back it up before moving the application.
+Choose Sign up to create a server account and start with a blank planner. Server accounts are separate from browser accounts. Keep the terminal open while using the app. Stop it with Control-C. The embedded H2 database lives in ./data. Keep that directory private and back it up before moving the application.
 
 ## MySQL
 Use an empty database named lifesync and a dedicated MySQL user with privileges limited to that database. The application creates its tables at startup. In zsh run the following with your database username.
