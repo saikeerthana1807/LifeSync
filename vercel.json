@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node build-vercel.mjs",
+  "outputDirectory": "dist"
+}
